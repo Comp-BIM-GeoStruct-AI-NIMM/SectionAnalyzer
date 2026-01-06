@@ -1,0 +1,52 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.flakes8
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual Environments ---
+# Ignora la carpeta del entorno virtual (no se sube a GitHub)
+venv/
+env/
+ENV/
+.env
+.venv
+
+# --- IDEs / Editors ---
+# Ignora configuraciones de VS Code, PyCharm o Sublime
+.vscode/
+.idea/
+*.swp
+*.swo
+.history/
+
+# --- Data & Temporary Files ---
+# Ignora archivos temporales de Excel y logs
+~$*.xlsx
+*.log
+*.tmp
+
+# --- Compiled UI (PyQt5) ---
+# Si usas Qt Designer, ignora los archivos generados si prefieres 
+# que se generen en tiempo de ejecución
+# *.py (solo si tus archivos UI compilados tienen un patrón específico)
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db

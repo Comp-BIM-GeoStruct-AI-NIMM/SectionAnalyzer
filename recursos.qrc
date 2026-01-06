@@ -1,0 +1,7 @@
+<RCC>
+  <qresource>
+    <file>imgs/clockwise_arrow.png</file>
+    <file>imgs/counter-clockwise_arrow.png</file>
+    <file>imgs/counter-clockwise_arrow.png</file>
+  </qresource>
+</RCC>
